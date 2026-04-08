@@ -6,7 +6,7 @@ Official Links:
 [`Dobot Magician Lite`](https://www.dobot-robots.com/products/education/magician-lite.html)  
 [`DobotEDU`](https://pypi.org/project/DobotEDU/): official Python library
 
-Magician Lite is the educational entry model robot arm from Dobot, therefore it can be less accurate and functional than some of their more advanced models. This scripts demonstrates how a fixed camera with proper calibration can be used to perform colour recognition and enables the robot arm to perform related tasks. 
+Magician Lite is the educational entry model robot arm from Dobot. It can be less accurate and functional than some of their more advanced models but it is sufficient for demonstrating basic tasks. This script shows how a fixed camera with proper calibration can be used to perform colour recognition and enables the robot arm to do related tasks. Since Magician Lite does not come with a fixed camera, this script uses the mounted camera to take a snapshot at the robot's home position.
 
 ## Device Requirements
 1. **Dobot Magician Lite** with the soft gripper.
@@ -60,4 +60,8 @@ Magician Lite is the educational entry model robot arm from Dobot, therefore it 
     /dev/cu.usbserial-110
     ```
 
-3. Replace the placeholders with the correct values from the previous step and run `vision_based_pick_and_place.py`. Adjust the red blocks for better calibration. 
+3. Place four **red blocks** on the workspace mat where it's labelled A, C, D and F. 
+
+4. Replace the placeholders with the correct values from **step 3** and run `vision_based_pick_and_place.py`. 
+
+5. Adjust the **red blocks** for better calibration. 

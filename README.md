@@ -62,6 +62,6 @@ Magician Lite is the educational entry model robot arm from Dobot. It can be les
 
 3. Place four **red blocks** on the workspace mat where it's labelled A, C, D and F. 
 
-4. Replace the placeholders with the correct values from **step 3** and run `vision_based_pick_and_place.py`. 
+4. Replace the placeholders with the correct values from **step 2** and run `vision_based_pick_and_place.py`. 
 
 5. Adjust the **red blocks** for better calibration. 

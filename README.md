@@ -11,7 +11,7 @@ Magician Lite is the educational entry model robot arm from Dobot, therefore it 
 ## Device Requirements
 1. **Dobot Magician Lite** with the soft gripper.
 2. The official workspace mat with coordinates.
-3. Four <span style="color: #f00000">**red**</span> blocks for calibration, some <span style="color: #0032e6">**blue**</span> and <span style="color: #e6d200">**yellow**</span>* blocks for sorting.
+3. Four **red** blocks for calibration, some **blue** and **yellow*** blocks for sorting.
 
 \* Green blocks may confuse the camera since the workspace mat and the coordinates are labelled green.
 
@@ -34,11 +34,11 @@ Magician Lite is the educational entry model robot arm from Dobot, therefore it 
 
     Script outputs: 
     ```bash
-    Port: Port: /dev/ttyUSB0 | Description: USB2.0-Serial
+    Port: /dev/ttyUSB0 | Description: USB2.0-Serial
     ```  
     or  
     ```bash
-    Port: Port: /dev/ttyACM0 | Description: USB2.0-Serial
+    Port: /dev/ttyACM0 | Description: USB2.0-Serial
     ``` 
     What to copy to the main script:
     ```bash
@@ -53,7 +53,7 @@ Magician Lite is the educational entry model robot arm from Dobot, therefore it 
 
     Script outputs: 
     ```bash
-    Port: Port: /dev/cu.usbserial-110 | Description: USB-Serial Controller
+    Port: /dev/cu.usbserial-110 | Description: USB-Serial Controller
     ```
     What to copy to the main script:
     ```bash
